@@ -35,7 +35,6 @@ Whether you're studying, coding, reading, or working on a project, FocusFlow giv
 - 📱 **Responsive Design** – Use the application across different screen sizes.
 
 
-
 ## 🖥️ Preview
 
 <div align="center">
@@ -82,7 +81,7 @@ Follow these steps to run FocusFlow locally.
 git clone https://github.com/harvir011/FocusFlow.git
 ```
 
-**2. Navigate to the project folder**
+**2. Navigate to the project's folder**
 
 ```bash
 cd FocusFlow
